@@ -5,10 +5,10 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Last updated:** December 10, 2026
+**Last updated:** December 11, 2026
 **Effective date:** [PLACEHOLDER: date this version is published]
 **Service:** Soonar, the pet care companion app for iPhone and Android ("Soonar")
-**Data controller:** [PLACEHOLDER: your full legal name], [PLACEHOLDER: postal address]
+**Data controller:** Alvaro Jimenez, [PLACEHOLDER: postal address]
 **Contact:** ajaguilar722@gmail.com
 
 *(Español más abajo / Spanish version below.)*
@@ -99,7 +99,7 @@ Soonar is meant for adults caring for pets. It is not directed to children under
 ## 7. Keeping and deleting data
 
 - **Data on your phone** stays until you delete it: delete a pet, use Settings > Delete local data, or uninstall the app. We cannot recover it for you.
-- **Your account** stays until you ask us to delete it. Email us from the address linked to your account and we will delete it within 30 days.
+- **Your account** stays until you delete it. Use Settings > Delete account: it deletes your sign-in and the AI usage count right away, then removes everything Soonar keeps on your phone. If you no longer have the app, email us from the address linked to your account and we will delete it within 30 days.
 - **AI usage counts** are kept only as long as needed to apply daily limits.
 - **Nearby-care results** are cached for up to 30 days per area and contain no personal data.
 - **Crash reports** are kept by our provider for up to 90 days.
@@ -118,17 +118,17 @@ If we change this policy, we will update the date above and, for important chang
 
 ## 10. Contact
 
-[PLACEHOLDER: your full legal name], [PLACEHOLDER: postal address]
+Alvaro Jimenez, [PLACEHOLDER: postal address]
 ajaguilar722@gmail.com
 
 ---
 
 # Política de privacidad
 
-**Última actualización:** 10 de diciembre de 2026
+**Última actualización:** 11 de diciembre de 2026
 **Fecha de entrada en vigor:** [PLACEHOLDER: fecha de publicación de esta versión]
 **Servicio:** Soonar, la app de cuidado de mascotas para iPhone y Android ("Soonar")
-**Responsable del tratamiento:** [PLACEHOLDER: nombre legal completo], [PLACEHOLDER: dirección postal]
+**Responsable del tratamiento:** Alvaro Jimenez, [PLACEHOLDER: dirección postal]
 **Contacto:** ajaguilar722@gmail.com
 
 ## 1. Qué cubre esta política
@@ -217,7 +217,7 @@ Soonar está pensada para personas adultas que cuidan mascotas. No está dirigid
 ## 7. Conservación y eliminación
 
 - **Los datos de tu teléfono** se conservan hasta que los borres: elimina una mascota, usa Ajustes > Eliminar datos locales o desinstala la app. No podemos recuperarlos por ti.
-- **Tu cuenta** se conserva hasta que nos pidas eliminarla. Escríbenos desde el correo vinculado a tu cuenta y la eliminaremos en un plazo de 30 días.
+- **Tu cuenta** se conserva hasta que la elimines. Usa Ajustes > Eliminar cuenta: borra al momento tu inicio de sesión y el recuento de uso de IA, y después todo lo que Soonar guarda en tu teléfono. Si ya no tienes la app, escríbenos desde el correo vinculado a tu cuenta y la eliminaremos en un plazo de 30 días.
 - **Los recuentos de uso de IA** se conservan solo el tiempo necesario para aplicar los límites diarios.
 - **Los resultados de cuidados cercanos** se guardan en caché hasta 30 días por zona y no contienen datos personales.
 - **Los informes de errores** los conserva nuestro proveedor hasta 90 días.
@@ -236,5 +236,5 @@ Si cambiamos esta política, actualizaremos la fecha de arriba y, si el cambio e
 
 ## 10. Contacto
 
-[PLACEHOLDER: nombre legal completo], [PLACEHOLDER: dirección postal]
+Alvaro Jimenez, [PLACEHOLDER: dirección postal]
 ajaguilar722@gmail.com
