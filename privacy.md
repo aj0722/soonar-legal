@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Last updated:** December 11, 2026
+**Last updated:** December 27, 2026
 **Effective date:** [PLACEHOLDER: date this version is published]
 **Service:** Soonar, the pet care companion app for iPhone and Android ("Soonar")
 **Data controller:** Alvaro Jimenez, [PLACEHOLDER: postal address]
@@ -43,10 +43,11 @@ We use the account to keep your session and to apply fair-use limits to the AI f
 
 ### AI suggestions (optional)
 Some features use an AI model to turn your words into a structured entry: Ask a concern, voice logging and the visit overview in the vet summary. When you use them, Soonar's server sends to our AI provider only what the feature needs:
-- Ask a concern and voice logging: the words you wrote or said (as text), the species, the app language and the list of entries Soonar could log.
-- Visit overview: the species, the dated care records and medications you chose to include, and their notes.
+- Ask a concern: the words you wrote or said (as text), the species, the app language and the list of check-ins Soonar could log.
+- Voice logging: the same, plus the names of your pet's active medications, so it can match them.
+- Visit overview: the species, your dated check-ins and their notes since the last vet visit (or the last 30 days), and the names of your pet's active medications. The app asks for your permission, naming this data, before the first draft.
 
-Soonar never sends your pet's name, your contacts or your account identity to the AI provider. To keep the service fair, our server counts how many AI requests each account makes per day (an account identifier, a date and a number, nothing else). You can turn AI suggestions off in Settings; the app then works without them.
+Soonar never adds your pet's name, your contacts or your account identity to what it sends; they reach the AI provider only if you type them in your own words or notes. To keep the service fair, our server counts how many AI requests each account makes per day (an account identifier, a date and a number, nothing else). You can turn AI suggestions off in Settings; the app then works without them.
 
 ### Voice (optional)
 When you speak to Soonar, your phone's speech recognition turns your speech into text on the phone itself; Soonar requires on-device recognition. Soonar never receives or stores audio. The text is only saved if you confirm it.
@@ -125,7 +126,7 @@ ajaguilar722@gmail.com
 
 # Política de privacidad
 
-**Última actualización:** 11 de diciembre de 2026
+**Última actualización:** 27 de diciembre de 2026
 **Fecha de entrada en vigor:** [PLACEHOLDER: fecha de publicación de esta versión]
 **Servicio:** Soonar, la app de cuidado de mascotas para iPhone y Android ("Soonar")
 **Responsable del tratamiento:** Alvaro Jimenez, [PLACEHOLDER: dirección postal]
@@ -161,10 +162,11 @@ Usamos la cuenta para mantener tu sesión y aplicar límites de uso justo a las 
 
 ### Sugerencias de IA (opcional)
 Algunas funciones usan un modelo de IA para convertir tus palabras en un registro: Consultar una preocupación, el registro por voz y el resumen de la visita en el resumen para el veterinario. Cuando las usas, el servidor de Soonar envía a nuestro proveedor de IA solo lo que la función necesita:
-- Consultar una preocupación y registro por voz: las palabras que escribiste o dijiste (como texto), la especie, el idioma de la app y la lista de registros que Soonar puede crear.
-- Resumen de la visita: la especie, los registros de cuidado con fecha y las medicaciones que elegiste incluir, con sus notas.
+- Consultar una preocupación: las palabras que escribiste o dijiste (como texto), la especie, el idioma de la app y la lista de revisiones que Soonar puede crear.
+- Registro por voz: lo mismo, más los nombres de los medicamentos activos de tu mascota, para poder relacionarlos.
+- Resumen de la visita: la especie, tus revisiones con fecha y sus notas desde la última visita al veterinario (o los últimos 30 días), y los nombres de los medicamentos activos de tu mascota. La app te pide permiso, indicando estos datos, antes del primer borrador.
 
-Soonar nunca envía al proveedor de IA el nombre de tu mascota, tus contactos ni la identidad de tu cuenta. Para mantener un uso justo, nuestro servidor cuenta cuántas solicitudes de IA hace cada cuenta al día (un identificador de cuenta, una fecha y un número, nada más). Puedes desactivar las sugerencias de IA en Ajustes; la app sigue funcionando sin ellas.
+Soonar nunca añade a lo que envía el nombre de tu mascota, tus contactos ni la identidad de tu cuenta; solo llegan al proveedor de IA si los escribes en tus propias palabras o notas. Para mantener un uso justo, nuestro servidor cuenta cuántas solicitudes de IA hace cada cuenta al día (un identificador de cuenta, una fecha y un número, nada más). Puedes desactivar las sugerencias de IA en Ajustes; la app sigue funcionando sin ellas.
 
 ### Voz (opcional)
 Cuando hablas a Soonar, el reconocimiento de voz de tu teléfono convierte lo que dices en texto en el propio teléfono; Soonar exige el reconocimiento en el dispositivo. Soonar nunca recibe ni guarda audio. El texto solo se guarda si lo confirmas.
